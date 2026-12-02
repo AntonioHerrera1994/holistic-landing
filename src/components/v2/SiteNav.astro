@@ -93,6 +93,7 @@ const isActive = (href: string) => path === href || (href !== '/' && path.starts
     font-size: 14.5px;
     font-weight: 500;
     padding: 10px 14px;
+    white-space: nowrap;
     border-radius: 999px;
     transition: background-color 0.25s var(--ease), color 0.25s var(--ease);
   }
@@ -144,7 +145,7 @@ const isActive = (href: string) => path === href || (href !== '/' && path.starts
   .lang-switch[data-active='en'] .lang-thumb { transform: translateX(100%); }
   .lang-switch:hover .lang-thumb { box-shadow: 0 4px 12px -4px rgba(9,30,61,.5); }
 
-  .snav-cta { padding: 13px 22px; font-size: 14px; }
+  .snav-cta { padding: 13px 22px; font-size: 14px; white-space: nowrap; }
 
   .snav-burger {
     display: none;
@@ -191,7 +192,7 @@ const isActive = (href: string) => path === href || (href !== '/' && path.starts
   .snav-sheet .btn { margin-top: 14px; justify-content: center; }
   @keyframes sheetIn { from { opacity: 0; transform: translateY(10px); } }
 
-  @media (max-width: 1180px) {
+  @media (max-width: 1300px) {
     .snav-links { display: none; }
     .snav-burger { display: block; }
   }

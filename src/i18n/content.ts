@@ -1,3 +1,4 @@
+import { vet } from './vet';
 // Textos del rediseño (home + tanatología) en ES/EN.
 // Criterio de redacción: toda terapia se presenta como COMPLEMENTARIA,
 // sin promesas de resultado, sin "cura", sin cifras no comprobables.
@@ -157,6 +158,19 @@ export const home = {
           href: '/dental-prices',
           fine: '*Compared with average U.S. prices for the same procedures as listed on our price page. Your final quote depends on your clinical evaluation.',
         },
+        {
+          id: 'german',
+          img: 'german',
+          name: 'Dr. Germán Pérez Gallegos',
+          service: vet.en.expert.service,
+          tag: vet.en.expert.tag,
+          title: vet.en.expert.title,
+          text: vet.en.expert.text,
+          chips: vet.en.expert.chips,
+          cta: vet.en.expert.cta,
+          href: '/holistic-veterinary',
+          fine: '',
+        },
       ],
     },
     closing: {
@@ -245,6 +259,19 @@ export const home = {
           cta: 'Ver precios dentales',
           href: '/servicios-dentales',
           fine: '*Comparado con precios promedio en EE. UU. para los mismos procedimientos publicados en nuestra lista de precios. Tu cotización final depende de tu valoración clínica.',
+        },
+        {
+          id: 'german',
+          img: 'german',
+          name: 'Dr. Germán Pérez Gallegos',
+          service: vet.es.expert.service,
+          tag: vet.es.expert.tag,
+          title: vet.es.expert.title,
+          text: vet.es.expert.text,
+          chips: vet.es.expert.chips,
+          cta: vet.es.expert.cta,
+          href: '/veterinaria-holistica',
+          fine: '',
         },
       ],
     },

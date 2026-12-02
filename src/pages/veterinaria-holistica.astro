@@ -1,0 +1,14 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SiteNav from '../components/v2/SiteNav.astro';
+import VetPage from '../components/v2/VetPage.astro';
+import Footer from '../components/espanol/FooterEsp.astro';
+import { vet } from '../i18n/vet';
+const t = vet.es;
+---
+
+<Layout title={t.seoTitle} description={t.seoDesc} lang="es">
+	<SiteNav lang="es" />
+	<main><VetPage lang="es" /></main>
+	<Footer />
+</Layout>

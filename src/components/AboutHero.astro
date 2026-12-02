@@ -4,8 +4,11 @@ import HeroHolistic from './v2/HeroHolistic.astro'
 import '../styles/about/abouthero.css'
 import DrHenriquez from '../assets/doctor.webp'
 import Nutritionist from '../assets/opt/equipo2.webp'
-import Gloria from '../assets/opt/gloria.webp'
+import Gloria from '../assets/opt/gloria-tanatologia.webp'
 import DraDentista from '../assets/opt/equipo1.webp'
+
+import German from '../assets/opt/dr-german.webp'
+import { vet } from '../i18n/vet'
 
 const team = [
     {
@@ -35,6 +38,13 @@ const team = [
         name: "Dr. Gisselle Heredia",
         badge: "Dentistry",
         bio: "This holistic dental practice merges modern dentistry with natural, biocompatible methods, focusing on the mouth-body connection through minimally invasive, non-toxic treatments."
+    },
+    {
+        img: German,
+        role: vet.en.team.role,
+        name: "Dr. Germán Pérez Gallegos",
+        badge: vet.en.team.badge,
+        bio: vet.en.team.bio
     }
 ];
 ---

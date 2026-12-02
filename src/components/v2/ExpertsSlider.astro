@@ -5,14 +5,15 @@
  * Para agregar otro experto: añade un item en home[lang].experts.items (i18n/content.ts)
  * y su foto en el mapa `photos` de abajo.
  */
-import Gloria from '../../assets/opt/gloria.webp';
+import Gloria from '../../assets/opt/gloria-tanatologia.webp';
 import Dentist from '../../assets/opt/equipo1.webp';
+import German from '../../assets/opt/dr-german.webp';
 import { home, type Lang } from '../../i18n/content';
 
 interface Props { lang?: Lang }
 const { lang = 'en' } = Astro.props;
 const t = home[lang].experts;
-const photos: Record<string, ImageMetadata> = { gloria: Gloria, dentist: Dentist };
+const photos: Record<string, ImageMetadata> = { gloria: Gloria, dentist: Dentist, german: German };
 const arrow = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
 const total = String(t.items.length).padStart(2, '0');
 ---

@@ -4,8 +4,11 @@ import HeroHolistic from '../v2/HeroHolistic.astro'
 import '../../styles/about/abouthero.css'
 import DrHenriquez from '../../assets/doctor.webp'
 import Nutrioioga from '../../assets/opt/equipo2.webp'
-import Gloria from '../../assets/opt/gloria.webp'
+import Gloria from '../../assets/opt/gloria-tanatologia.webp'
 import DraDentista from '../../assets/opt/equipo1.webp'
+
+import German from '../../assets/opt/dr-german.webp'
+import { vet } from '../../i18n/vet'
 
 const team = [
     {
@@ -35,6 +38,13 @@ const team = [
         name: "Dr. Gisselle Heredia",
         badge: "Odontología",
         bio: "Esta práctica de odontología holística fusiona la odontología moderna con métodos naturales y biocompatibles, enfocándose en la conexión boca-cuerpo a través de tratamientos mínimamente invasivos y libres de tóxicos."
+    },
+    {
+        img: German,
+        role: vet.es.team.role,
+        name: "Dr. Germán Pérez Gallegos",
+        badge: vet.es.team.badge,
+        bio: vet.es.team.bio
     }
 ];
 ---
